@@ -2637,6 +2637,7 @@ function initContents() {
                 const primeira = (a.descPT || (a.bodyPT && a.bodyPT[0]) || (a.body && a.body[0]) || a.desc || '');
                 const resumo = primeira.slice(0, 210) + (primeira.length > 210 ? '...' : '');
                 return `<article class="patch-entry" data-article="${a.id}">
+                    ${cardImg(a)}
                     <div class="patch-head"><span class="patch-version">${esc(tituloPT(a))}</span><span class="patch-date">${esc(a.date)}</span></div>
                     <p>${esc(resumo)}</p>
                     <span class="patch-more">Ver o patch completo <i class="fa-solid fa-arrow-right"></i></span>
