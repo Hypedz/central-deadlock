@@ -1,14 +1,14 @@
 /* ATENCAO: arquivo gerado automaticamente pelo script tools/update-news.py
    Nao edite na mao: as mudancas sao perdidas na proxima atualizacao.
-   Ultima atualizacao: 05/12/2026 as 03:57 */
+   Ultima atualizacao: 05/12/2026 as 12:50 */
 window.STEAM_NEWS = {
- "updated": "05/12/2026 as 03:57",
+ "updated": "05/12/2026 as 12:50",
  "count": 15,
  "items": [
   {
    "id": "s1850460852999375",
    "title": "Minor Update - 11-30-2026",
-   "title_pt": "",
+   "title_pt": "Atualização secundária - 30/11/2026",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999375",
    "ts": 1796052223,
    "date": "30 nov 2026",
@@ -16,18 +16,18 @@ window.STEAM_NEWS = {
    "patch": true,
    "image": "",
    "desc": "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss - Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s - Uns...",
-   "desc_pt": "",
+   "desc_pt": "Mid-Boss: O tempo de queda do cristal rejuvenescedor não depende mais do valor líquido da equipe que matou o Mid-Boss - Mid-Boss: O tempo de queda do cristal rejuvenescedor foi reduzido de 7,5s para 6,5s - Uns...",
    "lines": [
     "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss - Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s - Unstable Rift: The trailing team no longer gains resists"
    ],
    "lines_pt": [
-    ""
+    "Mid-Boss: O tempo de drop do cristal Rejuvenator não depende mais do valor líquido da equipe que matou o Mid-Boss - Mid-Boss: O tempo de drop do cristal Rejuvenator foi reduzido de 7,5s para 6,5s - Unstable Rift: A equipe que está atrás não ganha mais resistências"
    ]
   },
   {
    "id": "s1850460852997301",
    "title": "Minor Update - 11-29-2026",
-   "title_pt": "",
+   "title_pt": "Atualização secundária - 29/11/2026",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852997301",
    "ts": 1796004268,
    "date": "30 nov 2026",
@@ -35,18 +35,18 @@ window.STEAM_NEWS = {
    "patch": true,
    "image": "",
    "desc": "Points required to unlock a hero for Ranked reduced from 35 to 30 - Base gun damage increased by 4% (except for Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist,...",
-   "desc_pt": "",
+   "desc_pt": "Pontos necessários para desbloquear um herói para Classificação reduzidos de 35 para 30 - Dano base da arma aumentado em 4% (exceto Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist,...",
    "lines": [
     "Points required to unlock a hero for Ranked reduced from 35 to 30 - Base gun damage increased by 4% (except for Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams and Rat King) - Base health increased by 25 - Extra respawn time for players richer than the enemy team's average net worth now ramps from 0% to 20% richer (instead of 15% to 30%, reminder that this doesn't kick in until 10m and ramps up fully by 25m) - Objectives nearby bounty split share increased from 25% to 40% (for example a solo player killing a walker gets a bigger share of the bounty now) - Troopers now deal increased damage to objectives after 10m, ramping from +0% at 10m to +25% at 30m (does not apply to the Patron) - Haunts bounty growth per minute increased from 1.08% to 1.5% (~9.5% more souls per haunt when killed at 30 min) - Medium Haunts bounty increased from 71 to 85 - Medium Haunts bounty respawn time reduced from 290s to 280s - Hard Haunts bounty respawn time reduced from 335s to 320s - Crates: Respawn time reduced from 180s to 165s - Haunted Souls secure rate increased by 7% - Mid-Boss: Roar HP threshold and rejuv crystal drop timer now depend on the net worth lead of the team, ranging from -15% to +15% NW. When behind 15% the roar is at 10% and timer at 6s. When ahead 15% the roar is at 60% and timer at 9s. Still at 30% and 7.5s when teams are even. -- Note: The different audio tracks authored are 6s, 6.5s, 7s, 7.5s, 8s and 9s. The timer and audio used is based on the closest value to one of those. The timer will always round to one of these values to suit the audio, keeping audio and the time it hits the ground in sync. - Mid-Boss: The HUD health bar now has a marker showing the health at which your team will trigger the roar. - Apollo: Riposte - Reduced horizontal distance of the knockback (airtime unchanged) - Baba: Granny Long Legs - Light melee now also does spirit damage (26+0.32 spirit scaling, which is 35% of the value of the heavy melee) - Baba: Feed The Birds - Can now melee while casting this - Kelvin: Move speed reduced from 6.7m to 6.5m - Kelvin: Arctic Beam - DPS now also scales up to max after 2.5s (ramps up from 25% to 100% DPS at 2.5s) - Kelvin: Arctic Beam - Move Speed slow and Fire Rate slow now start at 25% of their full value on first hit and ramp up to 100% over 2.5s of beam contact (previously they were bugged and starting out much higher than tooltip described, especially before getting the T1) - Warden: Stamina cooldown increased from 4.5s to 5.25s - Warden: Last Stand - Range reduced from 12m to 11m - Warden: Last Stand - DPS reduced from 70 to 65 - Warden: Last Stand - Hero Lifesteal reduced from 90% to 70% - Warden: Last Stand - T2 now also provides +20% Hero Lifesteal - Warden: Last Stand - T2 DPS reduced from +50 to +40 - Wraith: Card Trick - T3 now also increases card generation rate by 8%"
    ],
    "lines_pt": [
-    ""
+    "Pontos necessários para desbloquear um herói para Ranqueado reduzidos de 35 para 30 - Dano base da arma aumentado em 4% (exceto para Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams e Rat King) - Vida base aumentada em 25 - Tempo de respawn extra para jogadores mais ricos que o patrimônio líquido médio do time inimigo agora aumenta de 0% a 20% mais rico (em vez de 15% a 30%, lembre-se de que isso não entra em ação antes dos 10m e aumenta totalmente aos 25m) - A parcela de divisão da recompensa de objetivos próximos aumentou de 25% para 40% (por exemplo, um jogador solo matando um caminhante recebe uma parcela maior da recompensa agora) - Os soldados agora causam dano maior aos objetivos após 10m, aumentando de +0% aos 10m para +25% aos 30m (não se aplica a o Patrono) - O crescimento da recompensa de Assombrações por minuto aumentou de 1,08% para 1,5% (~9,5% mais almas por assombração quando morto em 30 min) - A recompensa de Assombrações Médias aumentou de 71 para 85 - O tempo de reaparecimento da recompensa de Assombrações Médias foi reduzido de 290s para 280s - O tempo de respawn das recompensas de Assombrações Difíceis foi reduzido de 335s para 320s - Caixas: tempo de reaparecimento reduzido de 180 para 165 - Taxa de segurança de Haunted Souls aumentada em 7% - Mid-Boss: Roar HP limiar e rejuv cristal drop timer agora dependem da liderança de patrimônio líquido da equipe, variando de -15% a +15% NW. Quando atrás de 15% o rugido está em 10% e o cronômetro em 6s. Quando adiantado 15% o rugido está em 60% e o cronômetro em 9s. Ainda em 30% e 7,5s quando as equipes estão empatadas. - Nota: As diferentes faixas de áudio de autoria são 6s, 6,5s, 7s, 7,5s, 8s e 9s. O temporizador e o áudio utilizados baseiam-se no valor mais próximo de um deles. O cronômetro sempre arredondará para um desses valores para se adequar ao áudio, mantendo o áudio e o tempo em que ele atinge o solo sincronizados. - Mid-Boss: A barra de saúde do HUD agora tem um marcador mostrando a saúde com a qual sua equipe irá acionar o rugido. - Apollo: Riposte - Distância horizontal reduzida do empurrão (tempo de antena inalterado) - Baba: Granny Long Legs - Corpo a corpo leve agora também causa dano espiritual (26+0,32 escala de espírito, que é 35% do valor do corpo a corpo pesado) - Baba: Feed The Birds - Agora pode corpo a corpo ao lançar isso - Kelvin: Velocidade de movimento reduzida de 6,7m para 6,5m - Kelvin: Arctic Beam - DPS agora também escala até máximo após 2,5s (aumenta de 25% para 100% DPS em 2,5s) - Kelvin: Arctic Beam - Velocidade de movimento lenta e taxa de tiro lenta agora começam em 25% de seu valor total no primeiro golpe e aumentam para 100% ao longo de 2,5s de contato do feixe (anteriormente eles estavam bugados e começando muito mais alto do que a dica descrita descrita, especialmente antes de obter o T1) - Warden: Recarga de resistência aumentada de 4,5s para 5,25s - Warden: Last Stand - Alcance reduzido de 12m para 11m - Warden: Last Stand - DPS reduzido de 70 para 65 - Warden: Last Stand - Hero Lifesteal reduzido de 90% para 70% - Warden: Last Stand - T2 agora também fornece +20% Hero Lifesteal - Warden: Last Stand - T2 DPS reduzido de +50 para +40 - Wraith: Card Trick - T3 agora também aumenta a taxa de geração de cartões em 8%"
    ]
   },
   {
    "id": "s1850460852992007",
    "title": "Minor Update - 11-27-2026",
-   "title_pt": "",
+   "title_pt": "Atualização secundária - 27/11/2026",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992007",
    "ts": 1795833226,
    "date": "28 nov 2026",
@@ -54,12 +54,12 @@ window.STEAM_NEWS = {
    "patch": true,
    "image": "",
    "desc": "Apollo: Riposte - Now procs on melee hits - Apollo: Riposte - Cooldown reduced from 22s to 20s - Apollo: Riposte - T2 debuff duration increased from +1s to +1.25s - Baba: Base bullet resista...",
-   "desc_pt": "",
+   "desc_pt": "Apollo: Riposte - Agora aciona ataques corpo a corpo - Apollo: Riposte - Cooldown reduzido de 22s para 20s - Apollo: Riposte - Duração do debuff T2 aumentada de +1s para +1,25s - Baba: Resis...",
    "lines": [
     "Apollo: Riposte - Now procs on melee hits - Apollo: Riposte - Cooldown reduced from 22s to 20s - Apollo: Riposte - T2 debuff duration increased from +1s to +1.25s - Baba: Base bullet resistance increased from -7% to -4% - Baba: Threadsap - Cooldown reduced from 28s to 26s - Baba: Threadsap - Spirit Damage Per Bullet increased from 12 + 0.26 to 18 + 0.3 - Baba: Granny Long Legs - Cooldown reduced from 32s to 30s - Baba: Granny Long Legs - Heavy Melee now takes 0.1s less time to play out - Baba: Granny Long Legs - Heavy Melee spirit damage scaling increased from 0.6 to 0.9 - Baba: Feed The Birds - T1 increased from +4m Cast Range to +5m"
    ],
    "lines_pt": [
-    ""
+    "Apollo: Riposte - Agora ativa ataques corpo a corpo - Apollo: Riposte - Cooldown reduzido de 22s para 20s - Apollo: Riposte - Duração do debuff T2 aumentada de +1s para +1,25s - Baba: Resistência base à bala aumentada de -7% para -4% - Baba: Threadsap - Cooldown reduzido de 28s para 26s - Baba: Threadsap - Dano espiritual por bala aumentado de 12 + 0,26 a 18 + 0,3 - Baba: Granny Long Legs - Cooldown reduzido de 32s para 30s - Baba: Granny Long Legs - Heavy Melee agora leva 0,1s a menos para ser executado - Baba: Granny Long Legs - Escala de dano de espírito de Heavy Melee aumentado de 0,6 para 0,9 - Baba: Feed The Birds - T1 aumentado de +4m Alcance de lançamento para +5m"
    ]
   },
   {
