@@ -2037,8 +2037,8 @@ function renderHeroModal() {
    O arquivo data/steam-news.js é gerado pelo script tools/update-news.py
    (ou pelo GitHub Actions, todo dia). Se ele não existir, o site usa as
    notícias fixas do array NEWS acima. */
-const STEAM_POOL = ['McGinnis.png', 'Vindicta.png', 'Kelvin.png', 'Holliday.png', 'Shiv.png',
-    'Abrams.png', 'Pocket.png', 'Ivy.png', 'Sinclair.png', 'Vyper.png'];
+const STEAM_POOL = ['McGinnis.webp', 'Vindicta.webp', 'Kelvin.webp', 'Holliday.webp', 'Shiv.webp',
+    'Abrams.webp', 'Pocket.webp', 'Ivy.webp', 'Sinclair.webp', 'Vyper.webp'];
 
 function steamHeroImg(texto, i) {
     const t = ' ' + String(texto || '').toLowerCase() + ' ';
