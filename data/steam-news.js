@@ -1,8 +1,8 @@
 /* ATENCAO: arquivo gerado automaticamente pelo script tools/update-news.py
    Nao edite na mao: as mudancas sao perdidas na proxima atualizacao.
-   Ultima atualizacao: 05/12/2026 as 21:00 */
+   Ultima atualizacao: 06/12/2026 as 02:08 */
 window.STEAM_NEWS = {
- "updated": "05/12/2026 as 21:00",
+ "updated": "06/12/2026 as 02:08",
  "count": 15,
  "items": [
   {
