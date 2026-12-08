@@ -681,7 +681,14 @@ async function copiarComparacao() {
         await navigator.clipboard.writeText(texto);
         showToast('Comparação copiada!');
     } catch (e) {
-        window.prompt('Copie a comparação:', texto);
+        const ta = document.createElement('textarea');
+        ta.value = texto;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('Comparação copiada!'); } catch (e) { showToast('Não foi possível copiar automaticamente.', 'error'); }
+        document.body.removeChild(ta);
     }
 }
 let profile = (() => {
@@ -5505,7 +5512,14 @@ function initProfile() {
                     await navigator.clipboard.writeText(url);
                     showToast('Link da build copiado!');
                 } catch (e) {
-                    window.prompt('Copie o link da build:', url);
+                    const ta = document.createElement('textarea');
+                    ta.value = url;
+                    ta.style.position = 'fixed';
+                    ta.style.left = '-9999px';
+                    document.body.appendChild(ta);
+                    ta.select();
+                    try { document.execCommand('copy'); showToast('Link da build copiado!'); } catch (e) { showToast('Não foi possível copiar automaticamente.', 'error'); }
+                    document.body.removeChild(ta);
                 }
             }
             else if (a === 'savedbuild-png') {
@@ -5931,7 +5945,17 @@ function baixarQRCode() {
 
 function copiarTexto(texto, mensagem) {
     const ok = () => showToast(mensagem || 'Copiado!');
-    const falha = () => window.prompt('Copie o texto:', texto);
+    const falha = () => {
+        // Fallback sem prompt(): cria textarea temporário
+        const ta = document.createElement('textarea');
+        ta.value = texto;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); ok(); } catch (e) { showToast('Não foi possível copiar automaticamente.', 'error'); }
+        document.body.removeChild(ta);
+    };
     if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(texto).then(ok).catch(falha);
         return;
@@ -5943,14 +5967,31 @@ async function copyText() {
     const txt = cardText(profile);
     if (typeof window.cdlTrack === 'function') window.cdlTrack('perfil_copiar_texto');
     try { await navigator.clipboard.writeText(txt); showToast('Texto do cartão copiado!'); }
-    catch (e) { window.prompt('Copie o texto do cartão:', txt); }
+    catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('Texto do cartão copiado!'); } catch (e) { showToast('Não foi possível copiar automaticamente.', 'error'); }
+        document.body.removeChild(ta);
+    }
 }
-
 async function copyLink() {
     const url = profileShareURL();
     if (typeof window.cdlTrack === 'function') window.cdlTrack('perfil_copiar_link');
     try { await navigator.clipboard.writeText(url); showToast('Link do cartão copiado!'); }
-    catch (e) { window.prompt('Copie o link do cartão:', url); }
+    catch (e) {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('Link do cartão copiado!'); } catch (e) { showToast('Não foi possível copiar automaticamente.', 'error'); }
+        document.body.removeChild(ta);
+    }
 }
 
 /* Compartilhar: no celular abre o menu do próprio aparelho (WhatsApp, Discord...);
@@ -5963,7 +6004,16 @@ async function compartilhar(dados) {
     }
     const url = dados.url || location.href;
     try { await navigator.clipboard.writeText(url); showToast('Link copiado para compartilhar!'); }
-    catch (erro) { window.prompt('Copie o link para compartilhar:', url); }
+    catch (erro) {
+        const ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('Link copiado para compartilhar!'); } catch (e) { showToast('Não foi possível copiar automaticamente.', 'error'); }
+        document.body.removeChild(ta);
+    }
     return false;
 }
 function shareProfile() {

@@ -23,6 +23,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 
@@ -58,16 +59,30 @@ def traduzir(texto, cache):
     chave = hashlib.md5(texto.encode("utf-8")).hexdigest()
     if chave in cache:
         return cache[chave]
+    
     url = TRADUTOR.format(texto=urllib.parse.quote(texto))
     pedido = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    with urllib.request.urlopen(pedido, timeout=25) as resposta:
-        dados = json.loads(resposta.read().decode("utf-8"))
-    traducao = "".join(p[0] for p in dados[0] if p and p[0]).strip().replace("\n", " ")
-    traducao = re.sub(r"\s+", " ", traducao)
-    if traducao:
-        traducao = traducao[0].upper() + traducao[1:]
-        cache[chave] = traducao
-    return traducao
+    
+    # Retry com backoff exponencial para 429 (rate limit)
+    max_tentativas = 3
+    for tentativa in range(max_tentativas):
+        try:
+            with urllib.request.urlopen(pedido, timeout=25) as resposta:
+                dados = json.loads(resposta.read().decode("utf-8"))
+            traducao = "".join(p[0] for p in dados[0] if p and p[0]).strip().replace("\n", " ")
+            traducao = re.sub(r"\s+", " ", traducao)
+            if traducao:
+                traducao = traducao[0].upper() + traducao[1:]
+                cache[chave] = traducao
+            return traducao
+        except urllib.error.HTTPError as erro:
+            if erro.code == 429 and tentativa < max_tentativas - 1:
+                espera = 2 ** tentativa  # 1s, 2s, 4s
+                print("   (rate limit 429, aguardando {}s antes de tentar novamente...)".format(espera))
+                time.sleep(espera)
+                continue
+            raise
+    return ""
 
 
 def main():

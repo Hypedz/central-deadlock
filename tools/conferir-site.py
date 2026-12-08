@@ -130,16 +130,17 @@ def idade_texto(horas):
 
 
 def parse_carimbo(valor):
-    """Le '03/11/2026 as 18:10'. Os robos do GitHub rodam em UTC."""
+    """Le '03/11/2026 as 18:10'. O carimbo no arquivo está no horário de Brasília (UTC-3)."""
     if not valor:
         return None
     achado = re.search(r"(\d{1,2}/\d{1,2}/\d{4})\s+as\s+(\d{1,2}:\d{2})", str(valor))
     if not achado:
         return None
     try:
+        # O carimbo no arquivo está no horário de Brasília (UTC-3)
         return datetime.datetime.strptime(
             achado.group(1) + " " + achado.group(2), "%d/%m/%Y %H:%M"
-        ).replace(tzinfo=datetime.timezone.utc)
+        ).replace(tzinfo=FUSO_BR)
     except ValueError:
         return None
 
@@ -296,7 +297,7 @@ ARQUIVOS_DADOS = [
 
 
 def verificar_dados(secao):
-    agora = datetime.datetime.now(datetime.timezone.utc)
+    agora = datetime.datetime.now(FUSO_BR)
 
     for relativo, nome, aviso_h, falha_h in ARQUIVOS_DADOS:
         caminho = os.path.join(BASE, relativo)
@@ -324,7 +325,7 @@ def verificar_dados(secao):
 
         if not carimbo:
             carimbo = datetime.datetime.fromtimestamp(
-                os.path.getmtime(caminho), tz=datetime.timezone.utc
+                os.path.getmtime(caminho), tz=FUSO_BR
             )
             origem = "data do arquivo (nao achei carimbo)"
 
@@ -359,7 +360,7 @@ def verificar_robos(secao, repo, tempo):
     if token:
         cabecalhos["Authorization"] = "Bearer " + token
 
-    agora = datetime.datetime.now(datetime.timezone.utc)
+    agora = datetime.datetime.now(FUSO_BR)
 
     # Consulta cada robo separadamente. Antes era uma lista unica com os
     # ultimos 60 runs do repositorio inteiro: como noticias e publicacao
@@ -400,7 +401,7 @@ def verificar_robos(secao, repo, tempo):
         ultima = execucoes[0]
         quando = ultima.get("created_at") or ""
         try:
-            data = datetime.datetime.fromisoformat(quando.replace("Z", "+00:00"))
+            data = datetime.datetime.fromisoformat(quando.replace("Z", "+00:00")).astimezone(FUSO_BR)
             horas = max(0.0, (agora - data).total_seconds() / 3600.0)
             idade = "ha " + idade_texto(horas)
         except Exception:
