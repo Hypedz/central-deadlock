@@ -1,10 +1,41 @@
 /* ATENCAO: arquivo gerado automaticamente pelo script tools/update-news.py
    Nao edite na mao: as mudancas sao perdidas na proxima atualizacao.
-   Ultima atualizacao: 10/12/2026 as 10:56 */
+   Ultima atualizacao: 11/12/2026 as 04:02 */
 window.STEAM_NEWS = {
- "updated": "10/12/2026 as 10:56",
- "count": 15,
+ "updated": "11/12/2026 as 04:02",
+ "count": 16,
  "items": [
+  {
+   "id": "s1851729137116116",
+   "title": "Holiday Greetings from NYC",
+   "title_pt": "",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116116",
+   "ts": 1796934201,
+   "date": "10 dez 2026",
+   "cat": "Steam",
+   "patch": false,
+   "image": "https://clan.cloudflare.steamstatic.com/images/45164767/fb709e88002782300e59984d73975e4869bb3688.png",
+   "desc": "Winter winds have breezed through Manhattan, bringing a fresh dusting of snow and decorations to the city streets. Head to the Financial District for a festive tree viewing and while you're...",
+   "desc_pt": "",
+   "lines": [
+    "Winter winds have breezed through Manhattan, bringing a fresh dusting of snow and decorations to the city streets. Head to the Financial District for a festive tree viewing and while you're there take a spin on the always-popular Fairfax Plaza ice skating rink. Between matches, cozy up to the fireplace in the Hideout to stay warm.",
+    "HOLIDAY GIFTS FROM SANTA",
+    "By winning matches during the event window, you'll earn progress towards three commemorative trinkets to display in your Hideout once the event has ended. But no peeking! Your gifts from Santa can't be opened until December 25th.",
+    "Hopefully you've been good this year, as Santa's gifts only come to those who wound up on the Nice List, and those who have been Naughty might find nothing but coal under their tree.",
+    "WAIT, HAS ANYONE SEEN THE BROKER?",
+    "Walking down Broadway, we've noticed that The Broker's old booth has seen some festive updates, though no one's actually caught a glimpse of him yet... Word on the street is he might make another appearance in the days leading up to Christmas for some holiday fun, until the cops inevitably shut down his stall again.",
+    "This winter event is available in-game now, and will run from Thursday December 10th, 2026 to Tuesday January 12th, 2027. Happy Holidays!"
+   ],
+   "lines_pt": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
   {
    "id": "s1850460852999375",
    "title": "Minor Update - 11-30-2026",
