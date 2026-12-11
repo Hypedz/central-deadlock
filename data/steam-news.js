@@ -1,14 +1,14 @@
 /* ATENCAO: arquivo gerado automaticamente pelo script tools/update-news.py
    Nao edite na mao: as mudancas sao perdidas na proxima atualizacao.
-   Ultima atualizacao: 11/12/2026 as 04:02 */
+   Ultima atualizacao: 11/12/2026 as 21:33 */
 window.STEAM_NEWS = {
- "updated": "11/12/2026 as 04:02",
+ "updated": "11/12/2026 as 21:33",
  "count": 16,
  "items": [
   {
    "id": "s1851729137116116",
    "title": "Holiday Greetings from NYC",
-   "title_pt": "",
+   "title_pt": "Saudações de feriado de Nova York",
    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116116",
    "ts": 1796934201,
    "date": "10 dez 2026",
@@ -16,7 +16,7 @@ window.STEAM_NEWS = {
    "patch": false,
    "image": "https://clan.cloudflare.steamstatic.com/images/45164767/fb709e88002782300e59984d73975e4869bb3688.png",
    "desc": "Winter winds have breezed through Manhattan, bringing a fresh dusting of snow and decorations to the city streets. Head to the Financial District for a festive tree viewing and while you're...",
-   "desc_pt": "",
+   "desc_pt": "Os ventos de inverno sopraram em Manhattan, trazendo uma nova camada de neve e decorações para as ruas da cidade. Vá ao Distrito Financeiro para ver a árvore festiva e enquanto estiver...",
    "lines": [
     "Winter winds have breezed through Manhattan, bringing a fresh dusting of snow and decorations to the city streets. Head to the Financial District for a festive tree viewing and while you're there take a spin on the always-popular Fairfax Plaza ice skating rink. Between matches, cozy up to the fireplace in the Hideout to stay warm.",
     "HOLIDAY GIFTS FROM SANTA",
@@ -27,13 +27,13 @@ window.STEAM_NEWS = {
     "This winter event is available in-game now, and will run from Thursday December 10th, 2026 to Tuesday January 12th, 2027. Happy Holidays!"
    ],
    "lines_pt": [
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    ""
+    "Os ventos de inverno sopraram em Manhattan, trazendo uma nova camada de neve e decorações para as ruas da cidade. Vá ao Financial District para ver uma árvore festiva e, enquanto estiver lá, dê uma volta na sempre popular pista de patinação no gelo Fairfax Plaza. Entre as partidas, aconchegue-se perto da lareira do Esconderijo para se manter aquecido.",
+    "PRESENTES DE FERIADO DO PAPAI NOEL",
+    "Ao vencer partidas durante a janela do evento, você ganhará progresso em três bugigangas comemorativas para exibir em seu Esconderijo quando o evento terminar. Mas nada de espiar! Seus presentes do Papai Noel não poderão ser abertos até 25 de dezembro.",
+    "Esperamos que você tenha se comportado bem este ano, já que os presentes do Papai Noel só chegam para aqueles que acabaram na Lista dos Agradáveis, e aqueles que foram malcriados podem não encontrar nada além de carvão debaixo de suas árvores.",
+    "ESPERE, ALGUÉM VIU O CORRETOR?",
+    "Caminhando pela Broadway, notamos que o antigo estande do The Broker passou por algumas atualizações festivas, embora ninguém o tenha visto ainda... Dizem que ele pode fazer outra aparição nos dias que antecedem o Natal para se divertir no feriado, até que a polícia inevitavelmente feche sua barraca novamente.",
+    "Este evento de inverno já está disponível no jogo e acontecerá de quinta-feira, 10 de dezembro de 2026, a terça-feira, 12 de janeiro de 2027. Boas festas!"
    ]
   },
   {
