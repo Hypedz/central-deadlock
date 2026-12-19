@@ -16,7 +16,7 @@ const HEROES_SOON = [];
 
 // Habilidades traduzidas automaticamente para portugues pelo script
 // tools/traduzir-jogo.py (o nome original em ingles fica no campo "name_en").
-// Ultima traducao: 19/12/2026 as 15:16
+// Ultima traducao: 19/12/2026 as 19:26
 const HEROES_DATA = [
   {
     "name": "Abrams",
