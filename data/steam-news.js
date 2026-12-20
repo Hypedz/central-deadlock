@@ -1,10 +1,29 @@
 /* ATENCAO: arquivo gerado automaticamente pelo script tools/update-news.py
    Nao edite na mao: as mudancas sao perdidas na proxima atualizacao.
-   Ultima atualizacao: 20/12/2026 as 01:31 */
+   Ultima atualizacao: 20/12/2026 as 07:19 */
 window.STEAM_NEWS = {
- "updated": "20/12/2026 as 01:31",
- "count": 16,
+ "updated": "20/12/2026 as 07:19",
+ "count": 17,
  "items": [
+  {
+   "id": "s1852363463743392",
+   "title": "Street Brawl Hotfix - 12-19-2026",
+   "title_pt": "Correção de briga de rua - 19/12/2026",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463743392",
+   "ts": 1797742073,
+   "date": "20 dez 2026",
+   "cat": "Patch Notes",
+   "patch": true,
+   "image": "",
+   "desc": "Street Brawl Hotfix: - Seraphim Wings: No longer grants damage reduction while in the air - Celestial Blessing: Cooldown increased from 30s to 40s - Celestial Blessing: Enhanced cooldown red...",
+   "desc_pt": "Hotfix de briga de rua: - Asas de Serafim: não concede mais redução de dano enquanto estiver no ar - Bênção Celestial: Tempo de recarga aumentado de 30 para 40 anos - Bênção Celestial: Tempo de recarga vermelho aprimorado...",
+   "lines": [
+    "Street Brawl Hotfix: - Seraphim Wings: No longer grants damage reduction while in the air - Celestial Blessing: Cooldown increased from 30s to 40s - Celestial Blessing: Enhanced cooldown reduction reduced from -20s to -10s - Haunting Shot: Cooldown increased from 2.5s to 3s - Shadow Strike: Fixed spirit resist reduction not applying at all - Shadow Strike: Now applies on melee abilities - Shadow Strike: Now always empowers the next melee attack to deal the bonus, rather than only within the invisibility period - Electric Slippers: Can now slide uphill - Cursed Relic: Enhanced changed from +0.25s duration and -40s cooldown to +0.75s duration and -20s cooldown - Rescue Beam: Enhanced changed from -45s cooldown and +15% healing to +30% max health healing - Disarming Hex: Enhanced changed from -8s cooldown and -7% bullet resist to -15% bullet resist and +2s duration - Echo Shard: Enhanced version also reduces the additional imbued ability cooldown by -50% - Bebop: Sticky Bomb - Bonus damage on hit increased from 1% to 1.3% - Bebop: Sticky Bomb - Bonus damage on kill increased from 2.5% to 3.25% - Doorman: Doorway - Cooldown reduced from 45s to 30s - Graves: Borrowed Decree - Ghoul health reduced from 180 (+8 per boon) to 135 (+6 per boon) - Graves: Borrowed Decree - Cooldown increased from 140s to 200s - McGinnis: Mini Turret - Lifetime reduced from 35s to 20s - Mina: Rake - Heal per kill increased from 25 to 50 - Mina: Nox Nostra - Starting bat count increased from 75 to 100 - Paige: Bookwyrm - Radius reduced from 4m to 3m - Paige: Bookwyrm - Burn duration reduced from 3s to 1.5s - Rat King: Rat Swarm - Duration reduced from 6s to 4s - Rat King: Rule, Ratannia! - Cooldown increased from 180s to 200s - Rat King: Rule, Ratannia! - Duration reduced from 9s to 7s - Solomon: Setup Bishop - Move cooldown increased from 3s to 5s - Solomon: Setup Bishop - Tile steps reduced from 2 to 1"
+   ],
+   "lines_pt": [
+    "Hotfix de Briga de Rua: - Asas de Serafim: Não concede mais redução de dano enquanto estiver no ar - Bênção Celestial: Tempo de recarga aumentado de 30s para 40s - Bênção Celestial: Redução de tempo de recarga aprimorada reduzida de -20s para -10s - Tiro Assombroso: Tempo de recarga aumentado de 2,5s para 3s - Shadow Strike: Corrigida redução de resistência de espírito que não se aplicava - Shadow Strike: Agora se aplica a habilidades corpo a corpo - Shadow Strike: Agora sempre capacita o próximo corpo a corpo ataque para distribuir o bônus, em vez de apenas dentro do período de invisibilidade - Chinelos Elétricos: agora podem deslizar colina acima - Relíquia Amaldiçoada: Aprimorado alterado de +0,25s de duração e -40s de recarga para +0,75s de duração e -20s de recarga - Feixe de Resgate: Aprimorado alterado de -45s de recarga e +15% de cura para +30% de cura de saúde máxima - Disarming Hex: Aprimorado alterado de -8s de recarga e -7% de resistência a bala para -15% de resistência à bala e +2s de duração - Echo Shard: A versão aprimorada também reduz o tempo de recarga adicional da habilidade imbuída em -50% - Bebop: Sticky Bomb - Dano bônus ao acertar aumentado de 1% para 1,3% - Bebop: Sticky Bomb - Dano bônus ao matar aumentado de 2,5% para 3,25% - Doorman: Doorway - Cooldown reduzido de 45s para 30s - Graves: Borrowed Decreto - Vida do Ghoul reduzida de 180 (+8 por benefício) para 135 (+6 por benefício) - Graves: Decreto Emprestado - Tempo de recarga aumentado de 140 para 200 - McGinnis: Mini Turret - Tempo de vida reduzido de 35 para 20 - Mina: Rake - Cura por morte aumentada de 25 para 50 - Mina: Nox Nostra - Contagem inicial de morcegos aumentada de 75 para 100 - Paige: Bookwyrm - Raio reduzido de 4m para 3m - Paige: Bookwyrm - Duração da queima reduzida de 3s para 1,5s - Rat King: Rat Swarm - Duração reduzida de 6s para 4s - Rat King: Governe, Ratannia! - Cooldown aumentado de 180 para 200 - Rat King: Rule, Ratannia! - Duração reduzida de 9s para 7s - Solomon: Configurar Bispo - Tempo de espera do movimento aumentado de 3s para 5s - Solomon: Configurar Bispo - Passos de peças reduzidos de 2 para 1"
+   ]
+  },
   {
    "id": "s1851729137116116",
    "title": "Holiday Greetings from NYC",
