@@ -1,10 +1,31 @@
 /* ATENCAO: arquivo gerado automaticamente pelo script tools/update-news.py
    Nao edite na mao: as mudancas sao perdidas na proxima atualizacao.
-   Ultima atualizacao: 22/12/2026 as 19:44 */
+   Ultima atualizacao: 23/12/2026 as 00:01 */
 window.STEAM_NEWS = {
- "updated": "22/12/2026 as 19:44",
- "count": 17,
+ "updated": "23/12/2026 as 00:01",
+ "count": 18,
  "items": [
+  {
+   "id": "s1852363463753014",
+   "title": "The Broker Arrives for the Holidays...",
+   "title_pt": "",
+   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753014",
+   "ts": 1797976474,
+   "date": "22 dez 2026",
+   "cat": "Patch Notes",
+   "patch": true,
+   "image": "https://clan.cloudflare.steamstatic.com/images/45164767/1cd0d600fc4bf4c138db1c85b4d3a93a7aafd4a1.png",
+   "desc": "At long last The Broker has returned to NYC, just in time for some last-minute shopping. This time, he's bringing 67 new festive items to shake things up for a few days. These new items won'...",
+   "desc_pt": "",
+   "lines": [
+    "At long last The Broker has returned to NYC, just in time for some last-minute shopping. This time, he's bringing 67 new festive items to shake things up for a few days. These new items won't cost you any souls, but as usual, The Broker's deals always come with a catch.",
+    "During Standard and Ranked games, The Broker's booth will open at 7 minutes, offering players a selection of one of three Tier 1 items. As the game progresses he will refresh his stock again, offering Tier 2 items at 14 minutes, Tier 3 at 21 minutes, and finally Tier 4 at 28 minutes. In Brawl, The Broker will have an additional item to offer you in each round. These gifts from The Broker will slot into four separate Broker-specific item slots. During this period players will temporarily have one more active item slot available. While law enforcement will likely catch wind and shut him down around Christmas time, it is possible he’ll return for a weekend encore this holiday season if the demand for his product remains high with the locals. In case you missed it, we wanted to give you all something to listen to while exchanging gifts this year. The Deadlock holiday music is now available on streaming services: https://deadlock.lnk.to/holiday We hope you enjoy, and continue having a great holiday season!"
+   ],
+   "lines_pt": [
+    "",
+    ""
+   ]
+  },
   {
    "id": "s1852363463743392",
    "title": "Street Brawl Hotfix - 12-19-2026",
