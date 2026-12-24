@@ -1,9 +1,9 @@
 /* ATENCAO: arquivo gerado automaticamente pelo script tools/update-news.py
    Nao edite na mao: as mudancas sao perdidas na proxima atualizacao.
-   Ultima atualizacao: 24/12/2026 as 07:06 */
+   Ultima atualizacao: 24/12/2026 as 15:13 */
 window.STEAM_NEWS = {
- "updated": "24/12/2026 as 07:06",
- "count": 18,
+ "updated": "24/12/2026 as 15:13",
+ "count": 17,
  "items": [
   {
    "id": "s1852363463753014",
@@ -626,27 +626,6 @@ window.STEAM_NEWS = {
    ],
    "lines_pt": [
     "Corrigidos bugs que faziam com que os soldados andassem muito devagar na pista - Rat King: Scrap Grenade - Corrigidos alguns bugs com mira saltitante - Rat King: Scrap Grenade - Dano aumentado de 65 para 70 - Rat King: Scrap Grenade - Dano T2 aumentado de 65 para 70 - Rat King: Rat Swarm - Cooldown base reduzido de 28s para 24s - Rat King: Rule, Ratannia! - Tempo de recarga aumentado de 130 para 160 - Rei Rato: Governe, Ratannia! - Redução de danos reduzida de 20% para 15% - Rei Rato: Governe, Ratannia! - Raio reduzido de 24m para 20m - Rei Rato: Governe, Ratannia! - Duração da carga reduzida de 12s para 10s - Rei Rato: Governe, Ratannia! - A velocidade de movimento bônus não aumenta mais com o Espírito - Rei Rato: Governe, Ratannia! - Agora cai mais rápido durante o carregamento - Rei Rato: Governe, Ratannia! - T1 +1m/s Velocidade de movimento para +2m/s Velocidade de movimento - Rei Rato: Governe, Ratannia! - T1 Não dá mais cooldown de -20s (cooldown total de 110s a 160s) - Rei Rato: Governe, Ratannia! - T2 Não concede mais +8s de Duração de Carga (duração total de carga de 20s a 10s) - Rei Rato: Regra, Ratannia! - Duração da bandeira T2 reduzida de +8s para +5s - Rei Rato: Governe, Ratannia! - Redução de dano T3 reduzida de 15% para 10% (Redução de dano total de 35% para 25%) - Sinclair: Regeneração de HP base reduzida de 2 para 1 - Sinclair: Arma - Alcance de queda reduzido de 25-61 para 20-60 - Sinclair: Arma - Dano base de bala reduzido de 17,76 para 16,5 - Sinclair: Vexing Bolt - Agora causa metade do dano a objetivos - Sinclair: Spectral Assistant - Alcance de queda da arma reduzido de 25-61 para 20-60 - Sinclair: Rabbit Hex - Raio reduzido de 6,5m para 6m - Sinclair: Rabbit Hex - T3 reduzido de +3m Raio para +2m - Sinclair: Audience Participation - Duração da cópia reduzida de 12s para 9s - Sinclair: Audience Participation - Cooldown copiado aumentado de 40% para 60%"
-   ]
-  },
-  {
-   "id": "s1845383656387709",
-   "title": "Listen up, Crumbums! Your King is here.",
-   "title_pt": "Ouça, Crumbums! Seu rei está aqui.",
-   "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1845383656387709",
-   "ts": 1790974791,
-   "date": "02 out 2026",
-   "cat": "Steam",
-   "patch": false,
-   "image": "https://clan.cloudflare.steamstatic.com/images/45164767/40a0a47432b4e8c857d40152295f1551702c1012.png",
-   "desc": "Scrap Grenade bouncing down Broadway, nor for his Swarm of Rats biting at their heels. By donning his Royal Pestments , the Rat King shakes off incoming damage, allowing him to bravely lead...",
-   "desc_pt": "Scrap Grenade quicando pela Broadway, nem por seu enxame de ratos mordendo seus calcanhares. Ao vestir suas Pestments Reais, o Rei Rato se livra dos danos recebidos, permitindo-lhe liderar bravamente...",
-   "lines": [
-    "Scrap Grenade bouncing down Broadway, nor for his Swarm of Rats biting at their heels. By donning his Royal Pestments , the Rat King shakes off incoming damage, allowing him to bravely lead the charge into battle. His loyal subjects will feel awed and inspired when they see the great Banner of Ratannia waving in the middle of combat, and those who oppose him will rue the day they ever thought they could overthrow the king. - \"Oh the rats are taking over, baby!\"",
-    "The Rat King is available to play now! Have a great weekend and keep those votes coming, as our next hero will be joining us on Tuesday at 2pm PDT. We'll see you then!"
-   ],
-   "lines_pt": [
-    "Scrap Grenade quicando pela Broadway, nem por seu enxame de ratos mordendo seus calcanhares. Ao vestir suas Pestments Reais, o Rei Rato se livra dos danos recebidos, permitindo-lhe liderar corajosamente o ataque na batalha. Seus súditos leais ficarão impressionados e inspirados quando virem a grande Bandeira de Ratannia balançando no meio do combate, e aqueles que se opõem a ele lamentarão o dia em que pensaram que poderiam derrubar o rei. - \"Oh, os ratos estão tomando conta, querido!\"",
-    "O Rei Rato já está disponível para jogar! Tenha um ótimo fim de semana e continue enviando votos, pois nosso próximo herói se juntará a nós na terça-feira às 14h PDT. Nos vemos então!"
    ]
   }
  ]
